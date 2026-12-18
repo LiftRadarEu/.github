@@ -1,7 +1,7 @@
-# 🚡 LiftRadar
+[![LiftRadar: status of ski resorts across Europe](banner.png)](https://liftradar.eu)
 
 **Open lifts and slopes, snow depth and avalanche danger for ski resorts across Europe, from the resorts' own reports.**
-Updated three times a day.
+Updated a few times a day.
 
 🌍 [liftradar.eu](https://liftradar.eu) · 📡 [API & MCP](https://liftradar.eu/api.html) · ℹ️ [About the data](https://liftradar.eu/about.html) · 💖 [Sponsor](https://github.com/sponsors/mironiasty)
 
